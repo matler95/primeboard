@@ -1,0 +1,6 @@
+Here are my Supabase keys:
+- Project URL: https://udxcmpxytmshgaxdnkai.supabase.co
+- Publishable key: sb_publishable_f5W6XPEkfEHw1DmfDncuHA_MLbFS0EK
+
+Find SUPABASE_URL and SUPABASE_KEY in both index.html and po-coach.html
+and swap them out for mine, then deploy.
